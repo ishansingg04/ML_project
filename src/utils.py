@@ -29,7 +29,7 @@ def evaluate_model(X_train,Y_train,X_test,Y_test,models,params):
             model = list(models.values())[i]
             para=params[list(models.keys())[i]]
 
-            gs=GridSearchCV(model,para,cv=3)
+            gs=GridSearchCV(model,para,cv=3,n_jobs=-1)
             gs.fit(X_train,Y_train)
 
             model.set_params(**gs.best_params_)
