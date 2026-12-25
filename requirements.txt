@@ -3,7 +3,7 @@ numpy
 seaborn
 matplotlib
 catboost
-xgboost
+xgboost-cpu
 dill
 flask
 #-e .
